@@ -1,1 +1,0 @@
-import{r as n}from"./db-CxAgC1FY.js";function r(t,u,{entity:a,entityId:s,caseId:i,details:l}={}){n("INSERT INTO activity_logs (user_id, action, entity, entity_id, case_id, details, ip) VALUES (?,?,?,?,?,?,?)",t?.user?.id??null,u,a??null,s??null,i??null,l?JSON.stringify(l):null,t?.ip??null),i&&n("UPDATE cases SET last_activity_at = datetime('now') WHERE id = ?",i)}export{r as a};
